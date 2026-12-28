@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COI Tracking Software for HOAs &amp; Property Managers | Skunky COI</title>
+<meta name="description" content="Collect, check and track vendor certificates of insurance, with automatic reminders before they expire. $200/month, unlimited vendors. 14-day free trial.">
+<link rel="canonical" href="https://skunkycoi.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skunky COI">
+<meta property="og:url" content="https://skunkycoi.com/">
+<meta property="og:title" content="Stop chasing COIs. Start tracking them automatically.">
+<meta property="og:description" content="Certificate of insurance tracking for HOAs and property managers.">
+<meta property="og:image" content="https://skunkycoi.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Skunky COI dashboard showing which vendors are covered, expiring or need action">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stop chasing COIs. Start tracking them automatically.">
+<meta name="twitter:description" content="Certificate of insurance tracking for HOAs and property managers.">
+<meta name="twitter:image" content="https://skunkycoi.com/og-image.png">
+<meta name="theme-color" content="#F7F6F0">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700&amp;display=swap">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/motion.css">
+<script src="/assets/intro.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Skunky COI","url":"https://skunkycoi.com/","image":"https://skunkycoi.com/og-image.png","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Certificate of insurance tracking for HOA management companies and property managers.","offers":{"@type":"Offer","price":"200","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"200","priceCurrency":"USD","unitText":"MONTH"}}}
+</script>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="2.2"/><path d="m13.6 14.6 2 2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 3h6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 4.2 2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M8 8h3M8 12h3M8 16h3M3 21h18"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13h5l1.5 3h5L16 13h5M5 5h14l2 8v6H3v-6z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.7-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3.6 15H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.1-2.7l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 2.7-1.1V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1.3z"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/></symbol>
+    <symbol id="i-rules" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 3"/></symbol>
+    <symbol id="i-report" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 16v-3M12 16V9M16 16v-5"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Skunky COI home"><span class="tile"><img src="/assets/logo.webp" width="30" height="30" alt=""></span><b>Skunky COI</b></a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
+      <svg class="ic bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ic x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <nav class="nav-links" id="site-menu" aria-label="Sections">
+      <a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="m-signin" href="https://app.skunkycoi.com/">Sign in</a>
+    </nav>
+    <a class="signin" href="https://app.skunkycoi.com/">Sign in</a>
+    <a class="btn primary sm" href="#pricing">Start free trial</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Stop chasing COIs. Start tracking them <span class="swash">automatically.<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14C40 6 90 4 197 9" fill="none" stroke="#8DAF98" stroke-width="6" stroke-linecap="round"/></svg></span></h1>
+        <p class="lede">Skunky COI collects, checks, and tracks your vendors' certificates of insurance, and nudges them before anything expires. Built for HOAs and property managers.</p>
+        <div class="hero-ctas">
+          <a class="btn primary xl" href="#pricing">Start 14-day free trial <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="micro">
+          <span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Card required, $0 for 14 days</span>
+          <span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Cancel anytime</span>
+        </div>
+      </div>
+
+      <div class="hero-shot">
+        <div class="frame" role="img" aria-label="Skunky COI dashboard: 11 of 24 vendors covered today, 7 expiring within 30 days, 11 needing action, and a timeline of upcoming expirations">
+          <div class="frame-bar"><i></i><i></i><i></i><span class="url">app.skunkycoi.com/dashboard</span></div>
+          <div class="shot"><div class="px">
+            <div class="px-side">
+              <div class="px-brand"><img class="logo" width="36" height="36" src="/assets/logo.webp" alt="">
+              <span><b>Skunky COI</b><small>Coastal Ridge Mgmt.</small></span></div>
+              <em>Workspace</em>
+              <span class="on"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg><b>Dashboard</b></span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><b>Vendors</b></span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg><b>Communities</b></span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><b>Certificates</b></span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-inbox"/></svg><b>Review queue</b><i>2</i></span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><b>Requirements</b></span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-upload"/></svg><b>Import</b></span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><b>Emails</b></span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-history"/></svg><b>Activity log</b></span>
+              <span><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><b>Team</b></span>
+              <span><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg><b>Billing</b></span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg><b>Settings</b></span>
+            </div>
+            <div>
+              <div class="px-top"><span>Coastal Ridge Management</span>›<b>Dashboard</b><span class="find">Search vendors</span><span class="who">Dana Whitfield</span><span class="av">DW</span></div>
+              <div class="px-body">
+                <div class="px-head"><div><div class="eyebrow">Coastal Ridge Management · Orlando, FL</div><h4>Good morning, Dana</h4><p>Tuesday, December 8, 2026 · 24 active vendors across 4 communities</p></div><span class="px-add"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg>Add vendor</span></div>
+                <div class="px-signal">
+                  <div><div class="eyebrow">Compliance signal</div><h5>11 of 24 vendors are covered today</h5></div>
+                  <div class="px-lamps">
+                    <div class="px-lamp" style="--c:var(--lamp-g)"><i></i><span><b>4</b><strong>In good standing</strong>Accepted by a reviewer · 1 with a written exception</span></div>
+                    <div class="px-lamp" style="--c:var(--lamp-a)"><i></i><span><b>7</b><strong>Expiring within 30 days</strong>Renewal requests are running</span></div>
+                    <div class="px-lamp" style="--c:var(--lamp-r)"><i></i><span><b>11</b><strong>Needs action</strong>6 non-compliant · 3 expired · 2 not submitted</span></div>
+                  </div>
+                  <div class="px-queue"><div><b>2 certificates waiting for you</b>A person accepts every certificate before it counts.</div><span>Open review queue <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+                  <div class="distbar"><i style="flex:3;background:var(--lamp-g)"></i><i style="flex:7;background:var(--lamp-a)"></i><i style="flex:1;background:#A895CC"></i><i style="flex:2;background:#8FB3E0"></i><i style="flex:6;background:var(--lamp-r)"></i><i style="flex:3;background:#B85B53"></i><i style="flex:2;background:#7E8F85"></i></div>
+                  <div class="legend"><span><i style="background:var(--lamp-g)"></i>Compliant <b>3</b></span><span><i style="background:var(--lamp-a)"></i>Expiring soon <b>7</b></span><span><i style="background:#A895CC"></i>Exception <b>1</b></span><span><i style="background:#8FB3E0"></i>Pending review <b>2</b></span><span><i style="background:var(--lamp-r)"></i>Non-compliant <b>6</b></span><span><i style="background:#B85B53"></i>Expired <b>3</b></span><span><i style="background:#7E8F85"></i>Not submitted <b>2</b></span></div>
+                </div>
+                <div class="px-panel"><h5>Expiration runway</h5><p>Earliest required policy line per vendor, next 90 days</p><div class="runway" data-runway></div></div>
+              </div>
+            </div>
+          </div></div>
+        </div>
+        <div class="toast"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span>Magnolia Waste opened your request<small>Policy expires in 19 days</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Built for -->
+  <div class="builtfor">
+    <div class="wrap">
+      <p>Made for</p>
+      <div class="aud">
+        <span><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg>HOA management companies</span>
+        <span><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg>Property managers</span>
+        <span><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>Community associations</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo video: the player loads only on click. To change the video, update data-youtube and the link -->
+  <section class="demo" id="demo" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">See it in action</span>
+        <h2 class="h2">Skunky COI in 2 minutes</h2>
+      </div>
+      <div class="video" id="demo-video" data-youtube="d3bbgE1IwtI">
+        <div class="ghost-ui" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <a class="play" href="https://youtu.be/d3bbgE1IwtI" target="_blank" rel="noopener" aria-label="Play the Skunky COI demo video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg></a>
+        <div class="meta"><span>Watch the demo</span><span class="mono">2 min</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section>
+    <div class="wrap problem-grid">
+      <div>
+        <div class="sec-head" style="margin-bottom:36px">
+          <span class="eyebrow">Sound familiar?</span>
+          <h2 class="h2">Your COI process is probably a spreadsheet and a prayer.</h2>
+        </div>
+        <div class="pains">
+          <div class="pain"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg></span><div><h3>The great PDF hunt</h3><p>Certificates buried in inboxes, folders and someone's desk drawer.</p></div></div>
+          <div class="pain"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><div><h3>Silent expirations</h3><p>That policy expired three months ago, and nobody noticed.</p></div></div>
+          <div class="pain"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg></span><div><h3>Something smells off</h3><p>An uninsured vendor on site means the liability might land on you.</p></div></div>
+        </div>
+      </div>
+      <div class="sheet" role="img" aria-label="A messy spreadsheet of vendor insurance dates, several in red">
+        <div class="sheet-top"><b>Vendor COIs FINAL (2) - copy.xlsx</b><span>· edited by 4 people</span></div>
+        <div class="sheet-scroll">
+          <table>
+            <tr><th></th><th>A · Vendor</th><th>B · GL exp.</th><th>C · Notes</th></tr>
+            <tr><td>2</td><td>Orange Blossom Roof.</td><td class="red">09/30/26</td><td class="q">asked 3x??</td></tr>
+            <tr><td>3</td><td>Gulf Breeze Pool</td><td>12/20/26</td><td></td></tr>
+            <tr><td>4</td><td>Magnolia Waste</td><td class="red">12/27</td><td class="q">check email from Jim</td></tr>
+            <tr><td>5</td><td>Lakeside Plumbing</td><td class="red">??</td><td class="q">new vendor, no COI yet</td></tr>
+            <tr><td>6</td><td><span class="x">Pinewood Lights</span></td><td class="x">03/02/25</td><td class="q">gone? not sure</td></tr>
+            <tr><td>7</td><td>Seminole Paving</td><td class="red">EXPIRED</td><td class="q">call Mon</td></tr>
+            <tr><td>8</td><td>Atlantic Elev.</td><td>3/13/2027</td><td class="q">PDF on Maria's desktop</td></tr>
+            <tr><td>9</td><td></td><td></td><td></td></tr>
+            <tr><td>10</td><td></td><td></td><td></td></tr>
+          </table>
+        </div>
+        <div class="sticky">where is the roofing COI?!</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How it works</span>
+        <h2 class="h2">Compliance in three steps (no clipboard required)</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-shot">
+            <div class="mini" role="img" aria-label="Add vendor form">
+              <h5>Add vendor</h5>
+              <div class="fld"><label>Company</label><div>Magnolia Waste Hauling</div></div>
+              <div class="fld"><label>Contact email</label><div>billing@magnoliawaste.example</div></div>
+              <span class="btn primary"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg>Add vendor</span>
+            </div>
+          </div>
+          <div class="step-text"><span class="n">1</span><div><h3>Add your vendors</h3><p>Just a name and an email. Adding many? Import them with our vendor template.</p></div></div>
+        </div>
+        <div class="step">
+          <div class="step-shot">
+            <div class="mini" role="img" aria-label="Vendor upload portal">
+              <h5>Coastal Ridge Management asks for your COI</h5>
+              <div class="drop"><svg class="ic" aria-hidden="true"><use href="#i-upload"/></svg>Drop your certificate here<br>PDF, JPG or a phone photo</div>
+              <div class="file"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><b>ACORD25_2027.pdf</b><span>Uploaded</span></div>
+            </div>
+          </div>
+          <div class="step-text"><span class="n">2</span><div><h3>They upload, we check</h3><p>Vendors get a link and upload their COI, no account needed.</p></div></div>
+        </div>
+        <div class="step">
+          <div class="step-shot">
+            <div class="mini mail" role="img" aria-label="Reminder email">
+              <div class="mail-meta"><span><b>Coastal Ridge Management</b> via Skunky COI</span><span>To: Magnolia Waste Hauling</span></div>
+              <div class="mail-sub">Your certificate expires in 14 days</div>
+              <p>Your general liability policy ends on Dec 27, 2026. Upload the renewed certificate so your work at Palmetto Crossing isn't interrupted.</p>
+              <span class="btn primary">Upload certificate</span>
+            </div>
+          </div>
+          <div class="step-text"><span class="n">3</span><div><h3>Kick back</h3><p>We send reminders before anything expires. You only step in when something turns red.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Features</span>
+        <h2 class="h2">Everything you need. Nothing that stinks.</h2>
+      </div>
+
+      <div class="feats">
+        <div class="feat">
+          <div class="feat-text">
+            <h3>Vendor self-upload portal</h3>
+            <p>They do the paperwork, you don't. Each vendor gets a private link that shows exactly what your communities require.</p>
+            <ul class="ticks">
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>No account, no password, works on a phone</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Lists the limits and additional insureds you need</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>The upload lands in your review queue right away</li>
+            </ul>
+          </div>
+          <div class="feat-shot">
+            <div class="phone" role="img" aria-label="Vendor portal on a phone">
+              <div class="phone-screen">
+                <div class="phone-status" aria-hidden="true"><span>9:41</span><svg viewBox="0 0 22 11"><rect x=".5" y=".5" width="18" height="10" rx="3" fill="none" stroke="currentColor"/><rect x="2" y="2" width="13" height="7" rx="1.5" fill="currentColor"/><path d="M20.5 4v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+                <div class="phone-top"><small>Certificate request</small><b>Coastal Ridge Management needs your insurance certificate</b></div>
+                <div class="phone-body">
+                  <div>
+                    <div class="req"><span>General liability, each occurrence</span><b>$1,000,000</b></div>
+                    <div class="req"><span>Aggregate</span><b>$2,000,000</b></div>
+                    <div class="req"><span>Workers' compensation</span><b>Statutory</b></div>
+                    <div class="req"><span>Additional insured</span><b>Windermere Oaks HOA</b></div>
+                  </div>
+                  <div class="drop"><svg class="ic" aria-hidden="true"><use href="#i-upload"/></svg>Tap to upload or take a photo</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feat">
+          <div class="feat-text">
+            <h3>AI reads the certificate, you approve it</h3>
+            <p>Dates, limits, insureds and endorsements are filled in for you. When something is hard to read, it tells you where to look.</p>
+            <ul class="ticks">
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A confidence score on every field</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Checked against each community's requirements</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>By default, nothing counts until a person accepts it</li>
+            </ul>
+          </div>
+          <div class="feat-shot">
+            <div class="read" role="img" aria-label="A scanned certificate next to the fields the AI filled in. The general aggregate is flagged for review with 58% confidence.">
+              <div class="scan"><div>
+                <b>CERTIFICATE OF LIABILITY INSURANCE</b>
+                <div><small>INSURED</small>Cypress Tree Experts LLC<br>Orlando, FL</div>
+                <div><small>INSURER A</small>Live Oak Insurance Group</div>
+                <div><small>GENERAL LIABILITY · POLICY EXP</small>12/01/2027</div>
+                <p><span>EACH OCCURRENCE</span>$2,000,000</p>
+                <p><span>GENERAL AGGREGATE</span><mark>$4,000,000</mark></p>
+                <div><small>DESCRIPTION OF OPERATIONS</small>Tree work services. Windermere Oaks HOA is included as additional insured with respect to general liability.</div>
+              </div></div>
+              <div class="fields">
+                <h5>Check the reading</h5>
+                <div class="rf"><span>Named insured <em>97%</em></span><div>Cypress Tree Experts LLC</div></div>
+                <div class="rf"><span>GL expiration <em>91%</em></span><div>12/01/2027</div></div>
+                <div class="rf mid"><span>GL each occurrence <em>86%</em></span><div>$2,000,000</div></div>
+                <div class="rf low"><span>GL general aggregate <em>58%</em></span><div>$1,000,000</div><small>Hard to read. Compare it with the document.</small></div>
+                <span class="btn primary">Accept reading</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feat">
+          <div class="feat-text">
+            <h3>Automatic reminders</h3>
+            <p>30, 14 and 7 days before expiration, on autopilot. If a vendor goes quiet, the community manager hears about it.</p>
+            <ul class="ticks">
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sent from your company name, replies go to your team</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Their insurance agent gets a copy</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A Monday summary for each manager</li>
+            </ul>
+          </div>
+          <div class="feat-shot">
+            <div class="ladder" role="img" aria-label="Reminder schedule for one vendor">
+              <h5>Magnolia Waste Hauling <span>GL expires Dec 27, 2026</span></h5>
+              <div class="rung done" style="--c:var(--forest-700)"><span class="when">30 days</span><span class="pip"></span><span><b>Renewal request</b><small>Sent Nov 27 · opened</small></span></div>
+              <div class="rung" style="--c:var(--forest-700)"><span class="when">14 days</span><span class="pip"></span><span><b>Second request</b><small>Scheduled for Dec 13 · copy to their agent</small></span></div>
+              <div class="rung" style="--c:var(--lamp-a)"><span class="when">7 days</span><span class="pip"></span><span><b>Final reminder + heads-up to the manager</b><small>Scheduled for Dec 20</small></span></div>
+              <div class="rung" style="--c:var(--lamp-r)"><span class="when">Expired</span><span class="pip"></span><span><b>Expired notice, then weekly</b><small>Only if nothing arrives</small></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feat">
+          <div class="feat-text">
+            <h3>Real-time dashboard</h3>
+            <p>See who's covered, who's expiring and who's out, at a glance. Every policy line is checked on its own date.</p>
+            <ul class="ticks">
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>The next 90 days of renewals on one timeline</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Filter by community, trade or status</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Click any vendor for the full story</li>
+            </ul>
+          </div>
+          <div class="feat-shot">
+            <div class="runway-card" role="img" aria-label="Renewal timeline for the next 90 days">
+              <h5>Expiration runway <span>24 active vendors</span></h5>
+              <div class="runway-scroll"><div class="runway" data-runway></div></div>
+              <div class="distbar"><i style="flex:4;background:var(--lamp-g)"></i><i style="flex:7;background:var(--lamp-a)"></i><i style="flex:2;background:#8FB3E0"></i><i style="flex:11;background:var(--lamp-r)"></i></div>
+              <div class="legend"><span><i style="background:var(--lamp-g)"></i>In good standing <b>4</b></span><span><i style="background:var(--lamp-a)"></i>Expiring soon <b>7</b></span><span><i style="background:#8FB3E0"></i>Pending review <b>2</b></span><span><i style="background:var(--lamp-r)"></i>Needs action <b>11</b></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="minigrid">
+        <div class="mg"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><h4>Written exceptions</h4><p>Accept a gap on purpose, with who approved it, why, and the date it ends.</p></div>
+        <div class="mg"><svg class="ic" aria-hidden="true"><use href="#i-rules"/></svg><h4>Per-property requirements</h4><p>Each community sets its own limits, coverages and additional insureds.</p></div>
+        <div class="mg"><svg class="ic" aria-hidden="true"><use href="#i-history"/></svg><h4>Document history &amp; audit trail</h4><p>Every upload, review and email is logged with who did it and when.</p></div>
+        <div class="mg"><svg class="ic" aria-hidden="true"><use href="#i-report"/></svg><h4>Board-ready reports</h4><p>Export every certificate with a summary sheet when the board asks.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder's note -->
+  <section class="founder" id="founder">
+    <div class="wrap founder-grid">
+      <div class="founder-photo"><img src="/assets/bruno-victor-800.webp" srcset="/assets/bruno-victor-480.webp 480w, /assets/bruno-victor-800.webp 800w" sizes="(max-width:760px) min(100vw - 32px, 420px), 400px" width="800" height="800" loading="lazy" alt="Bruno Victor, founder of Skunky COI"></div>
+      <div class="founder-text">
+        <h2 class="h2">Why I built Skunky COI</h2>
+        <p>Hi, I'm Bruno, the software developer behind Skunky COI.</p>
+        <p>I worked on a large project that tracked document deadlines for third-party contractors. I saw how much depends on a date nobody is watching. When I looked at how HOAs and property managers handle vendor insurance, I found the same problem, often managed with spreadsheets and email.</p>
+        <p>So I built Skunky COI to do one job well: collect the certificates, watch the dates, and tell you what needs attention.</p>
+        <p>I run it on my own, from Brazil. When you write to us, I'm the one who answers. And your certificates are always yours: you can export them at any time.</p>
+        <p class="founder-sign"><b>Bruno Victor</b>Founder, Skunky COI</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" id="pricing">
+    <img class="skunk-bg" width="420" height="420" loading="lazy" src="/assets/logo.webp" alt="">
+    <div class="wrap price-grid">
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="eyebrow">Pricing</span>
+        <h2 class="h2">One plan. Everything included. No surprises.</h2>
+        <p class="lede">No per-vendor fees and no per-community tiers. Add your whole portfolio and pay the same.</p>
+      </div>
+      <div class="price-card">
+        <div class="top"><b>Skunky COI</b><span>14 days free</span></div>
+        <div class="amount"><b>$200</b><span>/ month</span></div>
+        <ul class="ticks">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Unlimited vendors</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>All features</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Email reminders</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Support</li>
+        </ul>
+        <a class="btn primary xl" href="https://app.skunkycoi.com/signup">Start 14-day free trial</a>
+        <p class="fine">Card required. Cancel before day 14 and you won't pay a cent.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="days">
+        <h3>What happens in your 14 days</h3>
+        <ol>
+          <li><span>Day 1</span><b>Add your vendors</b><p>Type them in, or import them with our vendor template. Then send the first certificate requests.</p></li>
+          <li><span>Week 1</span><b>Certificates come in</b><p>Vendors upload through their link. The AI fills in the fields, and you approve each one.</p></li>
+          <li><span>By day 14</span><b>You know where you stand</b><p>See who's covered, who's expiring and what's still missing. Stay for $200 a month, or cancel and pay nothing.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap faq-grid">
+      <div class="faq-side">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="h2">Questions, answered.</h2>
+        <div class="contact"><b>Still wondering?</b>Write to us at <a class="mono" href="mailto:hello@skunkycoi.com">hello@skunkycoi.com</a> and a real person will answer.</div>
+      </div>
+      <div class="faq-list">
+        <details open><summary>Do my vendors need to create an account?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Nope. They get a link, upload, done.</p></details>
+        <details><summary>What happens when a certificate expires?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>We remind the vendor before it happens and flag it on your dashboard if it does.</p></details>
+        <details><summary>What if the AI misreads a certificate?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>It shows how sure it is about each field and highlights the ones to double-check. A person on your team accepts each certificate before it counts, unless you choose to auto-accept readings that pass every check.</p></details>
+        <details><summary>Do you confirm coverage with the insurer?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>No. We track what the certificate says and when it expires. Verifying the policy itself stays with you.</p></details>
+        <details><summary>Can I set different requirements per property?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Yes, each property can have its own rules.</p></details>
+        <details><summary>Is my data secure?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Yes. Everything travels over HTTPS and is encrypted at rest. Certificates sit in private storage and open only through short-lived links. Each company's data is walled off from every other's at the database level. Payments go through Stripe, so we never see your card number.</p></details>
+        <details><summary>Why do you need a card for the trial?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>It keeps the trial for real teams. You won't be charged if you cancel before day 14.</p></details>
+        <details><summary>Can I cancel anytime?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Yes, with no contracts and no hard feelings.</p></details>
+        <details><summary>What happens to my data if I cancel?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Your workspace becomes read-only when the subscription ends, and you can export every certificate. We delete the data 60 days later.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final">
+    <div class="wrap">
+      <div class="final-card">
+        <div>
+          <h2>Your next vendor visit could be uncovered. Find out in 14 days.</h2>
+          <div class="act">
+            <a class="btn light xl" href="#pricing">Start free trial <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <small>Card required, $0 for 14 days · Cancel anytime</small>
+          </div>
+        </div>
+        <div class="mascot"><img width="122" height="122" loading="lazy" src="/assets/logo.webp" alt="Skunky, the Skunky COI mascot"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div style="display:grid;gap:14px;align-content:start">
+        <a class="brand" href="#top"><span class="tile"><img loading="lazy" src="/assets/logo.webp" width="30" height="30" alt=""></span><b>Skunky COI</b></a>
+        <p style="max-width:36ch">Certificate-of-insurance tracking for HOA management companies and property managers.</p>
+      </div>
+      <div><h2>Product</h2><ul><li><a href="#how">How it works</a></li><li><a href="#features">Features</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h2>Contact</h2><ul><li><a class="mono" href="mailto:hello@skunkycoi.com">hello@skunkycoi.com</a></li><li><a href="https://app.skunkycoi.com/">Sign in</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Skunky COI</span><span><a href="/privacy" style="color:inherit">Privacy Policy</a> · <a href="/terms" style="color:inherit">Terms of Service</a></span></div>
+  </div>
+</footer>
+
+<script src="/assets/site.js"></script>
+<script src="/assets/home.js"></script>
+
+<!-- Animations: GSAP + ScrollTrigger, Lenis (smooth scroll) and motion.js. Remove these four scripts, intro.js and motion.css for a static page. -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" integrity="sha384-eD5ubmuCcvTdCADWuSchJYE7wcj2nzNr0itbrh6w/KJyBiltSZ8w3VFRBSWu5YQ8" crossorigin="anonymous"></script>
+<script src="/assets/motion.js"></script>
+</body>
+</html>
